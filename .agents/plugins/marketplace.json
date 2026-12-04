@@ -1,0 +1,16 @@
+{
+  "name": "meridian",
+  "interface": {
+    "displayName": "Meridian"
+  },
+  "plugins": [
+    {
+      "name": "meridian",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "category": "productivity"
+    }
+  ]
+}
